@@ -26,3 +26,5 @@ Hello This Is The Specs That Support Reg Tweaks V2
 
 -No Bugs
 -Report Bugs In Discord Or Github
+
+<img width="819" height="460" alt="Logo" src="https://github.com/user-attachments/assets/4df5f9bc-ed57-46e2-a311-91b0b0ff2026" />
