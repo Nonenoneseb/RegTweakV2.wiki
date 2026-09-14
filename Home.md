@@ -20,4 +20,9 @@ Hello This Is The Specs That Support Reg Tweaks V2
 | Windows 11 23H2 x64 |  22631 | ✅ Mostly             |
 | Windows 11 24H2 x64 |  26100 | ✅ Mostly             |
 | Windows 11 25H2 x64 | 26200+ | ⚠️ Depends on updates |
-|Windows 10 And Above x32 |Not Support
+|Windows 10 And Above x32 |Not Support 
+
+
+
+-No Bugs
+-Report Bugs In Discord Or Github
